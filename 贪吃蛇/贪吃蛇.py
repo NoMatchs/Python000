@@ -1,6 +1,6 @@
 import curses
-import random
 import os
+import random
 
 # 最高分文件路径（放在脚本同目录）
 HIGH_SCORE_FILE = os.path.join(
