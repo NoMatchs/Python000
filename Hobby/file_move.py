@@ -3,7 +3,7 @@ import shutil
 from pathlib import Path
 from datetime import datetime
 
-DOWNLOAD_DIR = Path.home() / "D:\Obsidian Vault\Book"  # 默认下载目录，可改成你自己的
+DOWNLOAD_DIR = Path.home() / "D:/Obsidian Vault/Book"  # 默认下载目录，可改成你自己的
 
 # 分类规则：文件夹名 -> 扩展名集合
 RULES = {
