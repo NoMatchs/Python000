@@ -1,0 +1,13 @@
+s = "Hello xia"
+print(s)
+print(len(s))
+print(s.index("o"))
+print(s.count("i"))
+print(s[3:7])
+print(s[3:7:2])
+print(s[::-1])
+print(s.upper())
+print(s.lower())
+print(s.startswith("Hello"))
+print(s.endswith("xi"))
+print(s.split(" "))
